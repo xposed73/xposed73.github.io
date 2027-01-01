@@ -1,105 +1,421 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NADEEM AKHTAR KHAN - Software Developer</title>
-    <link rel="stylesheet" href="styles.css">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nadeem Akhtar Khan (xposed73) — Software Developer</title>
+  <meta name="description" content="Open-source software developer building local speech &amp; AI tools on Apple Silicon, Python automation, Android apps, and interactive cryptography education.">
+  <meta property="og:title" content="Nadeem Akhtar Khan (xposed73)">
+  <meta property="og:description" content="Open-source projects across local AI/speech (MLX), Python tooling, Android, and post-quantum cryptography education.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://xposed73.github.io/">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (() => {
+      try {
+        const saved = localStorage.getItem('xposed73-theme');
+        const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.setAttribute('data-theme', saved === 'dark' || saved === 'light' ? saved : (prefersDark ? 'dark' : 'light'));
+      } catch {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
 </head>
 <body>
-    <!-- Hero Section -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Nadeem Akhtar Khan home">
+        <img src="favicon.svg" alt="" width="28" height="28">
+        <span>xposed73</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#featured">Featured</a>
+        <a href="#projects">Projects</a>
+        <a href="#stack">Stack</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle light or dark theme">
+          <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41" stroke-linecap="round"/>
+          </svg>
+          <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"/>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn mobile-toggle" id="mobile-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile">
+      <a href="#featured">Featured</a>
+      <a href="#projects">Projects</a>
+      <a href="#stack">Stack</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
     <section id="home" class="hero">
-        <div class="hero-container">
-            <div class="hero-content">
-                <h1 class="hero-title">NADEEM AKHTAR KHAN</h1>
-                <p class="hero-subtitle">Software Developer & Open Source Enthusiast</p>
-                <p class="hero-description">Passionate about Python, Android Development, and contributing to open source projects</p>
-            </div>
+      <div class="container">
+        <span class="eyebrow">Open source developer · GitHub @xposed73</span>
+        <h1>Nadeem Akhtar Khan</h1>
+        <p class="hero-lead">
+          I build practical open-source software across local speech &amp; AI on Apple Silicon,
+          Python CLI/document tools, Android development, and interactive cryptography education.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">Explore projects</a>
+          <a class="btn btn-secondary" href="https://xposed73.github.io/pqc-frontier/">PQC Frontier ↗</a>
+          <a class="btn btn-ghost" href="https://github.com/xposed73" target="_blank" rel="noopener noreferrer">GitHub profile →</a>
         </div>
+
+        <div class="hero-meta" aria-label="Profile highlights">
+          <div>
+            <strong>2019</strong>
+            <span>On GitHub since</span>
+          </div>
+          <div>
+            <strong>Python · MLX</strong>
+            <span>Primary focus</span>
+          </div>
+          <div>
+            <strong>PyPI · Web · Android</strong>
+            <span>Shipped surfaces</span>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <!-- Main Project -->
-    <section id="project" class="project">
-        <div class="container">
-            <h2 class="section-title">Featured Project</h2>
-            <div class="project-card">
-                <div class="project-content">
-                    <h3>Kokoro Manim Voiceover</h3>
-                    <p>Professional library for generating high-quality voiceovers in Manim animations using the Kokoro-82M model.</p>
-                    <div class="project-tech">
-                        <span class="tech-tag">Python</span>
-                        <span class="tech-tag">Manim</span>
-                        <span class="tech-tag">AI/ML</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://github.com/xposed73/kokoro-manim-voiceover" class="project-link" target="_blank">
-                            <i class="fab fa-github"></i> GitHub
-                        </a>
-                        <a href="https://pypi.org/project/kokoro-manim-voiceover/" class="project-link" target="_blank">
-                            <i class="fas fa-external-link-alt"></i> PyPI
-                        </a>
-                    </div>
-                </div>
-            </div>
+    <!-- Featured Work -->
+    <section id="featured" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Featured work</span>
+            <h2>Flagship projects</h2>
+          </div>
         </div>
+
+        <div class="grid grid-2">
+          <article class="card card-spotlight">
+            <div class="card-top">
+              <span class="badge badge-accent">Live Platform · Astro</span>
+              <span class="mono-muted">pqc-frontier</span>
+            </div>
+            <h3>PQC Frontier</h3>
+            <p>
+              Open-source post-quantum cryptography learning platform featuring a 9-stage curriculum map
+              (107 indexed topics), global search, local progress tracking, standard-library Python labs,
+              and interactive browser sandboxes including a 2D Lattice Geometry Explorer.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Astro</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">Python</span>
+              <span class="tag">Cryptography</span>
+            </div>
+            <div class="card-links">
+              <a href="https://xposed73.github.io/pqc-frontier/" target="_blank" rel="noopener noreferrer">Open live site ↗</a>
+              <a href="https://github.com/xposed73/pqc-frontier" target="_blank" rel="noopener noreferrer">Source code →</a>
+            </div>
+          </article>
+
+          <article class="card card-spotlight">
+            <div class="card-top">
+              <span class="badge badge-accent">Published Package · PyPI</span>
+              <span class="mono-muted">kokoro-manim-voiceover</span>
+            </div>
+            <h3>Kokoro Manim Voiceover</h3>
+            <p>
+              Python library integrating the Kokoro-82M neural TTS model with Manim so creators can
+              generate synchronized local voiceovers directly inside programmatic math and explainer animations.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Python</span>
+              <span class="tag">Manim</span>
+              <span class="tag">Kokoro-82M</span>
+              <span class="tag">TTS</span>
+            </div>
+            <div class="card-links">
+              <a href="https://pypi.org/project/kokoro-manim-voiceover/" target="_blank" rel="noopener noreferrer">View on PyPI ↗</a>
+              <a href="https://github.com/xposed73/kokoro-manim-voiceover" target="_blank" rel="noopener noreferrer">Source code →</a>
+            </div>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <!-- Skills -->
-    <section id="skills" class="skills">
-        <div class="container">
-            <h2 class="section-title">Skills</h2>
-            <div class="skills-list">
-                <div class="skill-item">
-                    <i class="fab fa-python"></i>
-                    <span>Python</span>
-                </div>
-                <div class="skill-item">
-                    <i class="fab fa-android"></i>
-                    <span>Android</span>
-                </div>
-                <div class="skill-item">
-                    <i class="fab fa-java"></i>
-                    <span>Java</span>
-                </div>
-                <div class="skill-item">
-                    <i class="fas fa-mobile-alt"></i>
-                    <span>Jetpack Compose</span>
-                </div>
-            </div>
+    <!-- All Selected Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Selected repositories</span>
+            <h2>Open-source index</h2>
+            <p>Original public projects spanning local AI/speech, developer tools, security, mobile, and design.</p>
+          </div>
+          <div class="filter-group" role="group" aria-label="Filter projects by category">
+            <button type="button" class="pill" data-filter="all" aria-pressed="true">All (10)</button>
+            <button type="button" class="pill" data-filter="ai" aria-pressed="false">AI &amp; Voice</button>
+            <button type="button" class="pill" data-filter="tools" aria-pressed="false">Web &amp; Tools</button>
+            <button type="button" class="pill" data-filter="security" aria-pressed="false">Security &amp; Android</button>
+            <button type="button" class="pill" data-filter="media" aria-pressed="false">Media &amp; Design</button>
+          </div>
         </div>
+
+        <div class="grid grid-2" id="project-grid">
+          <article class="card" data-category="ai">
+            <div class="card-top">
+              <span class="badge">AI &amp; Voice</span>
+              <span class="mono-muted">Python</span>
+            </div>
+            <h3>kokoro-manim-voiceover</h3>
+            <p>Generate local Kokoro-82M neural voiceovers inside Manim animations. Published on PyPI.</p>
+            <div class="card-links">
+              <a href="https://github.com/xposed73/kokoro-manim-voiceover" target="_blank" rel="noopener noreferrer">GitHub →</a>
+              <a href="https://pypi.org/project/kokoro-manim-voiceover/" target="_blank" rel="noopener noreferrer">PyPI ↗</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="tools">
+            <div class="card-top">
+              <span class="badge">Web &amp; Tools</span>
+              <span class="mono-muted">Astro</span>
+            </div>
+            <h3>pqc-frontier</h3>
+            <p>Post-quantum cryptography learning platform with static search, Python starter labs, and interactive browser sandboxes.</p>
+            <div class="card-links">
+              <a href="https://github.com/xposed73/pqc-frontier" target="_blank" rel="noopener noreferrer">GitHub →</a>
+              <a href="https://xposed73.github.io/pqc-frontier/" target="_blank" rel="noopener noreferrer">Live site ↗</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="ai">
+            <div class="card-top">
+              <span class="badge">AI &amp; Voice</span>
+              <span class="mono-muted">Python · MLX / CUDA</span>
+            </div>
+            <h3>maya2-studio</h3>
+            <p>Gradio 6 studio for running Maya 2 Native locally — multilingual TTS (11 Indic languages + English), voice cloning, and voice design.</p>
+            <div class="card-links">
+              <a href="https://github.com/xposed73/maya2-studio" target="_blank" rel="noopener noreferrer">GitHub →</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="ai">
+            <div class="card-top">
+              <span class="badge">AI &amp; Voice</span>
+              <span class="mono-muted">Python · MLX</span>
+            </div>
+            <h3>VibeVoice-MLX-Studio</h3>
+            <p>Web UI and CLI for running Microsoft VibeVoice text-to-speech locally on Apple Silicon with MLX.</p>
+            <div class="card-links">
+              <a href="https://github.com/xposed73/VibeVoice-MLX-Studio" target="_blank" rel="noopener noreferrer">GitHub →</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="security">
+            <div class="card-top">
+              <span class="badge">Security &amp; Android</span>
+              <span class="mono-muted">Python</span>
+            </div>
+            <h3>snaposint</h3>
+            <p>Cross-platform Python OSINT toolkit for inspecting public profiles and exporting structured results to JSON, CSV, and Markdown.</p>
+            <div class="card-links">
+              <a href="https://github.com/xposed73/snaposint" target="_blank" rel="noopener noreferrer">GitHub →</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="tools">
+            <div class="card-top">
+              <span class="badge">Web &amp; Tools</span>
+              <span class="mono-muted">Python · ReportLab</span>
+            </div>
+            <h3>docout</h3>
+            <p>CLI utility for turning plain text or Markdown into cleanly styled PDF documents using ReportLab.</p>
+            <div class="card-links">
+              <a href="https://github.com/xposed73/docout" target="_blank" rel="noopener noreferrer">GitHub →</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="media">
+            <div class="card-top">
+              <span class="badge">Media &amp; Design</span>
+              <span class="mono-muted">Shell · Icecast</span>
+            </div>
+            <h3>radio-delay-engine</h3>
+            <p>24-hour time-shifted radio streaming pipeline built with Liquidsoap and Icecast for multi-timezone delayed broadcasts.</p>
+            <div class="card-links">
+              <a href="https://github.com/xposed73/radio-delay-engine" target="_blank" rel="noopener noreferrer">GitHub →</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="security">
+            <div class="card-top">
+              <span class="badge">Security &amp; Android</span>
+              <span class="mono-muted">Android</span>
+            </div>
+            <h3>DroidINT</h3>
+            <p>Android-based OSINT toolkit bundling WHOIS lookups, metadata extraction, and reconnaissance helpers.</p>
+            <div class="card-links">
+              <a href="https://github.com/xposed73/DroidINT" target="_blank" rel="noopener noreferrer">GitHub →</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="tools">
+            <div class="card-top">
+              <span class="badge">Web &amp; Tools</span>
+              <span class="mono-muted">TypeScript · React</span>
+            </div>
+            <h3>Rekhta-Ghazal-Scraper</h3>
+            <p>React web application that extracts Urdu verses from ghazals and exports them cleanly as plain text files.</p>
+            <div class="card-links">
+              <a href="https://github.com/xposed73/Rekhta-Ghazal-Scraper" target="_blank" rel="noopener noreferrer">GitHub →</a>
+              <a href="https://rekhta-ghazal-scraper.vercel.app" target="_blank" rel="noopener noreferrer">Live app ↗</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="media">
+            <div class="card-top">
+              <span class="badge">Media &amp; Design</span>
+              <span class="mono-muted">SVG · PNG</span>
+            </div>
+            <h3>asma_ul_husna</h3>
+            <p>Collection of Square Kufic calligraphy assets published as clean vector SVGs and golden-yellow PNG exports.</p>
+            <div class="card-links">
+              <a href="https://github.com/xposed73/asma_ul_husna" target="_blank" rel="noopener noreferrer">GitHub →</a>
+            </div>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <h2 class="section-title">Get In Touch</h2>
-            <p style="text-align: center; margin-bottom: 2rem; color: #64748b;">Let's connect and discuss opportunities!</p>
-            <div class="contact-info">
-                <div class="contact-item">
-                    <h3>Email</h3>
-                    <p>nadeemak755@gmail.com</p>
-                </div>
-                <div class="contact-item">
-                    <h3>GitHub</h3>
-                    <p><a href="https://github.com/xposed73" target="_blank">github.com/xposed73</a></p>
-                </div>
-            </div>
+    <!-- Stack -->
+    <section id="stack" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Technical focus</span>
+            <h2>Tools &amp; technologies</h2>
+          </div>
         </div>
+
+        <div class="grid grid-4">
+          <div class="stack-card">
+            <h3>Local AI &amp; Speech</h3>
+            <ul>
+              <li>Python</li>
+              <li>MLX (Apple Silicon)</li>
+              <li>PyTorch &amp; Gradio</li>
+              <li>Kokoro-82M / TTS pipelines</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <h3>Web &amp; Tooling</h3>
+            <ul>
+              <li>Astro &amp; TypeScript</li>
+              <li>React</li>
+              <li>ReportLab PDF generation</li>
+              <li>Static-first documentation</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <h3>Android &amp; Mobile</h3>
+            <ul>
+              <li>Java &amp; Kotlin</li>
+              <li>Jetpack Compose</li>
+              <li>ExoPlayer</li>
+              <li>CLI &amp; companion utilities</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <h3>Security &amp; Media</h3>
+            <ul>
+              <li>OSINT automation</li>
+              <li>Post-quantum crypto labs</li>
+              <li>Liquidsoap &amp; Icecast</li>
+              <li>FFmpeg workflows</li>
+            </ul>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <!-- Sponsors Section -->
-    <section id="sponsors" class="sponsors">
-        <div class="container">
-            <h2 class="section-title">Support My Work</h2>
-            <p style="text-align: center; margin-bottom: 2rem; color: #64748b;">If you find my projects helpful, consider sponsoring my open source work!</p>
-            <div class="sponsor-card">
-                <iframe src="https://github.com/sponsors/xposed73/card" title="Sponsor xposed73" height="225" width="600" style="border: 0; max-width: 100%;"></iframe>
+    <!-- Contact & Sponsors -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="grid grid-2" style="align-items: start;">
+          <div class="card">
+            <span class="eyebrow">Contact</span>
+            <h2 style="font-size: 1.6rem;">Get in touch</h2>
+            <p>
+              Open to collaboration on open-source tools, local speech/AI workflows, Android apps,
+              and technical education projects.
+            </p>
+            <div class="contact-list">
+              <div class="contact-row">
+                <span class="mono-muted">Email</span>
+                <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;">
+                  <a href="mailto:nadeemak755@gmail.com">nadeemak755@gmail.com</a>
+                  <button type="button" class="btn btn-secondary btn-sm" id="copy-email" data-email="nadeemak755@gmail.com">Copy</button>
+                </div>
+              </div>
+              <div class="contact-row">
+                <span class="mono-muted">GitHub</span>
+                <a href="https://github.com/xposed73" target="_blank" rel="noopener noreferrer">github.com/xposed73 ↗</a>
+              </div>
+              <div class="contact-row">
+                <span class="mono-muted">PyPI</span>
+                <a href="https://pypi.org/project/kokoro-manim-voiceover/" target="_blank" rel="noopener noreferrer">kokoro-manim-voiceover ↗</a>
+              </div>
             </div>
-        </div>
-    </section>
+          </div>
 
-    <script src="script.js"></script>
+          <div class="card">
+            <span class="eyebrow">Support open source</span>
+            <h2 style="font-size: 1.6rem;">Sponsor my work</h2>
+            <p>
+              If any of these tools, libraries, or learning labs save you time, sponsoring helps support
+              ongoing maintenance and open-source releases.
+            </p>
+            <iframe
+              src="https://github.com/sponsors/xposed73/card"
+              title="Sponsor xposed73 on GitHub"
+              height="185"
+              style="border: 0; width: 100%; border-radius: 10px; background: var(--bg);"
+              loading="lazy"
+            ></iframe>
+            <div class="card-links" style="margin-top: 0.25rem;">
+              <a href="https://github.com/sponsors/xposed73" target="_blank" rel="noopener noreferrer">Open GitHub Sponsors ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© Nadeem Akhtar Khan · <a href="https://github.com/xposed73">xposed73</a></span>
+      <span>Built with plain HTML, CSS, and JavaScript — zero tracking, zero CDN dependencies.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
