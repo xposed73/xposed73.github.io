@@ -9,8 +9,8 @@
   <meta property="og:description" content="Open-source projects across local AI/speech (MLX), Python tooling, Android, and post-quantum cryptography education.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://xposed73.github.io/">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">
+  <link rel="stylesheet" href="styles.css?v=2">
   <script>
     (() => {
       try {
@@ -70,34 +70,55 @@
   <main id="main">
     <!-- Hero -->
     <section id="home" class="hero">
-      <div class="container">
-        <span class="eyebrow">Open source developer · GitHub @xposed73</span>
-        <h1>Nadeem Akhtar Khan</h1>
-        <p class="hero-lead">
-          I build practical open-source software across local speech &amp; AI on Apple Silicon,
-          Python CLI/document tools, Android development, and interactive cryptography education.
-        </p>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Open source developer · GitHub @xposed73</span>
+          <h1>Nadeem Akhtar Khan</h1>
+          <p class="hero-lead">
+            I build practical open-source software across local speech &amp; AI on Apple Silicon,
+            Python CLI/document tools, Android development, and interactive cryptography education.
+          </p>
 
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#projects">Explore projects</a>
-          <a class="btn btn-secondary" href="https://xposed73.github.io/pqc-frontier/">PQC Frontier ↗</a>
-          <a class="btn btn-ghost" href="https://github.com/xposed73" target="_blank" rel="noopener noreferrer">GitHub profile →</a>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">Explore projects</a>
+            <a class="btn btn-secondary" href="https://xposed73.github.io/pqc-frontier/">PQC Frontier ↗</a>
+            <a class="btn btn-ghost" href="https://github.com/xposed73" target="_blank" rel="noopener noreferrer">GitHub profile →</a>
+          </div>
+
+          <div class="hero-meta" aria-label="Profile highlights">
+            <div>
+              <strong>2019</strong>
+              <span>On GitHub since</span>
+            </div>
+            <div>
+              <strong>Python · MLX</strong>
+              <span>Primary focus</span>
+            </div>
+            <div>
+              <strong>PyPI · Web · Android</strong>
+              <span>Shipped surfaces</span>
+            </div>
+          </div>
         </div>
 
-        <div class="hero-meta" aria-label="Profile highlights">
-          <div>
-            <strong>2019</strong>
-            <span>On GitHub since</span>
-          </div>
-          <div>
-            <strong>Python · MLX</strong>
-            <span>Primary focus</span>
-          </div>
-          <div>
-            <strong>PyPI · Web · Android</strong>
-            <span>Shipped surfaces</span>
-          </div>
-        </div>
+        <aside class="profile-card" aria-label="Developer summary">
+          <img
+            class="profile-avatar"
+            src="https://avatars.githubusercontent.com/u/46350409?v=4"
+            alt="Nadeem Akhtar Khan GitHub avatar"
+            width="96"
+            height="96"
+          >
+          <div class="profile-handle">@xposed73</div>
+          <p class="profile-note">
+            Shipping local-first AI tools, Python utilities, and open learning platforms.
+          </p>
+          <dl class="profile-facts">
+            <div><dt>Flagship</dt><dd><a href="https://xposed73.github.io/pqc-frontier/">PQC Frontier</a></dd></div>
+            <div><dt>PyPI</dt><dd><a href="https://pypi.org/project/kokoro-manim-voiceover/" target="_blank" rel="noopener noreferrer">kokoro-manim-voiceover</a></dd></div>
+            <div><dt>Contact</dt><dd><a href="#contact">Email &amp; links</a></dd></div>
+          </dl>
+        </aside>
       </div>
     </section>
 
@@ -386,22 +407,26 @@
             </div>
           </div>
 
-          <div class="card">
+          <div class="card card-sponsor">
             <span class="eyebrow">Support open source</span>
             <h2 style="font-size: 1.6rem;">Sponsor my work</h2>
             <p>
-              If any of these tools, libraries, or learning labs save you time, sponsoring helps support
-              ongoing maintenance and open-source releases.
+              If any of these tools, libraries, or learning labs save you time, sponsoring helps fund
+              ongoing maintenance, local AI experiments, and open-source releases.
             </p>
-            <iframe
-              src="https://github.com/sponsors/xposed73/card"
-              title="Sponsor xposed73 on GitHub"
-              height="185"
-              style="border: 0; width: 100%; border-radius: 10px; background: var(--bg);"
-              loading="lazy"
-            ></iframe>
-            <div class="card-links" style="margin-top: 0.25rem;">
-              <a href="https://github.com/sponsors/xposed73" target="_blank" rel="noopener noreferrer">Open GitHub Sponsors ↗</a>
+            <div class="sponsor-box">
+              <div class="sponsor-row">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M12 21s-7-4.35-9.5-8.5C.5 8.5 2.5 4.5 6.5 4.5c2.2 0 3.7 1.1 5.5 3 1.8-1.9 3.3-3 5.5-3 4 0 6 4 4 8C19 16.65 12 21 12 21Z" stroke-linejoin="round"/>
+                </svg>
+                <span>GitHub Sponsors · <strong>@xposed73</strong></span>
+              </div>
+              <p style="font-size: 0.88rem; color: var(--muted);">
+                One-time or monthly support directly through GitHub.
+              </p>
+              <a class="btn btn-primary" href="https://github.com/sponsors/xposed73" target="_blank" rel="noopener noreferrer" style="align-self: flex-start;">
+                Sponsor on GitHub ↗
+              </a>
             </div>
           </div>
         </div>
@@ -416,6 +441,6 @@
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=2"></script>
 </body>
 </html>
